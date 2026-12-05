@@ -3,7 +3,7 @@ Hi, I'm Ankit 👋
 AI and Python backend engineer focused on building practical LLM applications, backend services, and end-to-end ML systems.
 
 - Focus: Python, FastAPI, retrieval-augmented generation, LangGraph, and deployment
-- Experience: AI Engineering Intern at QNu Labs
+- Experience: Former AI Engineering Intern at QNu Labs
 - Open to: Early-career AI/ML and Python backend opportunities
 
 #### Featured projects
